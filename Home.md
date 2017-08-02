@@ -1,5 +1,13 @@
-PLC wiki
+# TOTORO - PLC project
 
+## Project description
+A PLC-like system with PLC structure. The Master (CPU) unit is a STM32F746G-DISCO board, the slaves are NUCLEO-L476RG. The Slaves are the I/O-s, the master is the brain. 
+
+Detailed project information: https://github.com/greenfox-academy/teaching-materials/tree/master/team-project/hardware/PLC
+## Project members
+* [Péter Incze](https://github.com/peterincze)
+* [Márton Lőrinczi](https://github.com/marcidelux)
+* [Gyula Rasztovich](https://github.com/RasztovichGy)
 ## Project shared folder with manuals, datasheets, notes
 https://drive.google.com/drive/folders/0Bzhs_di79UldUlZ0ZExwWGFnbFU?usp=sharing
 ## Project log
